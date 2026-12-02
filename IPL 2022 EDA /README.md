@@ -4,9 +4,9 @@
 
 This project focuses on performing **Exploratory Data Analysis (EDA)** on IPL 2022 match-level data using Python.
 
-The objective is to analyse team performances, toss decisions, match outcomes, venue statistics, scoring patterns and selected player performances through data manipulation and visualisation.
+The objective is to analyse team performances, toss decisions, match outcomes, venue statistics, scoring patterns and player performances through data manipulation and visualisation.
 
-The analysis helps identify patterns and trends within the IPL 2022 dataset and presents them through meaningful charts and observations.
+The analysis identifies patterns and trends within the IPL 2022 dataset and presents them through meaningful charts and observations.
 
 ## 🎯 Project Objectives
 
@@ -102,17 +102,34 @@ The project covers the following analysis:
 
 ## 📊 Key Findings
 
-Some important observations from the analysis:
+The following insights were identified through the analysis of IPL 2022 match data:
 
-1. Gujarat recorded the highest number of match wins (12).
-2. Gujarat achieved the highest calculated win percentage (75%).
-3. Chennai and Mumbai recorded the highest number of losses (10 each).
-4. Hyderabad won the highest number of tosses (10).
-5. The toss winner also won 36 out of 74 matches (48.6%).
-6. Teams chasing and defending each won 37 matches (50% each).
-7. Wankhede Stadium hosted the highest number of matches (21).
-8. The average first-innings score was 171.12, while the average second-innings score was 158.54.
-9. Quinton de Kock recorded the highest individual score of 140 runs.
+### Team Performance
+1. Gujarat had the most wins (12), while Chennai and Mumbai had the most losses (10 each).
+2. Gujarat had the highest win percentage (75%).
+
+### Toss Analysis
+3. Gujarat had the most matches won after winning the toss (7), while Mumbai had the most toss wins followed by match losses (6).
+4. Hyderabad won the most tosses (10).
+5. Winning the toss does not guarantee winning the match, as the toss winner and match winner were the same in only 48.6% of matches.
+
+### Chasing vs Defending
+6. Gujarat won the most matches while chasing (8), while Rajasthan and Lucknow won the most matches while defending (7 each).
+7. Chasing and defending had almost equal success rates (50%), with 37 wins each.
+
+### Venue Analysis
+8. Maharashtra Cricket Association Stadium appeared to favour defending teams, with more wickets falling in the second innings.
+9. Wankhede Stadium appeared to favour chasing teams.
+10. Narendra Modi Stadium appeared to be bowling-friendly, with more wickets falling in the first innings and generally lower scores. However, the small sample size makes it difficult to confirm this trend.
+11. Eden Gardens appeared to be batting-friendly, with the highest average scores and lowest bowling average. However, the small sample size makes this trend difficult to confirm.
+12. The average first-innings score was 171.12, while the average second-innings score was 158.54.
+
+### Player Performance
+13. Quinton de Kock won 2 Player of the Match awards, was his team's top scorer 5 times, and scored the highest individual score of 140.
+14. Yuzvendra Chahal, Umran Malik, Jasprit Bumrah and Wanindu Hasaranga took the most wickets in a single match (5 each).
+15. Jos Buttler won 3 Player of the Match awards and was his team's top scorer 7 times.
+16. Yuzvendra Chahal recorded the best bowling figures, taking 5 wickets in a match.
+17. Kuldeep Yadav won 4 Player of the Match awards and recorded 3 five-wicket bowling performances.
 
 ## 📈 Visualisations
 
@@ -139,7 +156,7 @@ IPL-2022-EDA/
     └── ipl.csv
 ```
 
-*The structure above is a suggested organisation. Adjust the filenames to match the files you actually upload.*
+*Adjust the filenames to match the files you actually upload.*
 
 ## ⚠️ Limitations
 
@@ -148,6 +165,7 @@ IPL-2022-EDA/
 - Top-scorer and best-bowler frequencies represent appearances in summary columns, not total runs or wickets.
 - Team win percentage uses appearances in the two team columns as the matches-played denominator.
 - Venue-level observations are descriptive and do not establish that a stadium inherently favours batting, bowling, chasing or defending.
+- Small sample sizes at certain venues limit the reliability of venue-based conclusions.
 - Descriptive relationships do not establish causation.
 
 ## 📝 Conclusion
@@ -160,9 +178,9 @@ This project is part of my ongoing journey in **Data Analytics**, and I look for
 
 ---
 
-**If you find this project interesting, feel free to explore the notebook and report!**
+⭐ If you find this project interesting, feel free to explore the notebook and report!
 
-⭐ Thank you for visiting this repository.
+**Thank you for visiting this repository.**
 
 ### Author
 **Satwik Kumar Reddy Konala**
